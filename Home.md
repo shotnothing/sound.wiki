@@ -19,7 +19,7 @@ I will avoid stuff like convolutions, kernels, RLC circuits, Fourier and Laplace
 * [3. Connectors](https://github.com/shotnothing/sound/wiki/3.-Connectors)
 * [4. Mixers](https://github.com/shotnothing/sound/wiki/4.-Mixers)
 * [5. Speakers](https://github.com/shotnothing/sound/wiki/5-.Speakers)
-* [6. Venues](https://github.com/shotnothing/sound/wiki/6.-Venues)
+* [6. Venues and Event Management](https://github.com/shotnothing/sound/wiki/6.-Venues-and-Event-Management)
 * [7. Common Issues](https://github.com/shotnothing/sound/wiki/7.-Common-Issues)
 * [Further Reading](https://github.com/shotnothing/sound/wiki/Further-Reading)
 
