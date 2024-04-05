@@ -2,8 +2,12 @@
 
 Welcome to my crash course on sound engineering!
 
-This guide is meant to be an accessible and concise crash-course to practical sound engineering for club events. As such, the scope of this guide is limited to:
-- Analog Systems
+This guide is meant to be an accessible and concise crash-course to practical sound engineering for NUS Hackers' events. As such, the scope of this guide is limited to:
+- **Fully Analog Systems**   
+(we probably won't encounter digital mixers cos they are costly and overkill for us)
+-
+
+
 
 **Parts:**  
 * [0. Introduction](https://github.com/shotnothing/sound/wiki/0.-Introduction)
