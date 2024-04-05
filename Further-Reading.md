@@ -11,4 +11,4 @@ https://s3.amazonaws.com/arena-attachments/559608/dd2eece63c4d53a0d1175925afdf17
 
 
 - **Your mixer manual**  
-RTFM
+RTFM!
