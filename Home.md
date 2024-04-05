@@ -10,7 +10,7 @@ This guide won't cover obscure stuff, the focus is stuff we are likely to see an
 - **Minimal Math and Technical Details**  
 I will avoid stuff like convolutions, kernels, RLC circuits, Fourier and Laplace transforms, etc., and treat components like black boxes. However, these are essential if you want to have a good understanding of sound engineering, which is not the goal of this guide.
 - **Minimal Music-specific Details**  
-I won't cover music-specific details like the sound envelope, ASDR, instrument mic-ing and EQ as they are not too relevant to our events.
+I won't cover music-specific details like the sound envelope, ADSR, instrument mic-ing and EQ as they are not too relevant to our events.
 
 
 **Parts:**  
