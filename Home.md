@@ -9,7 +9,8 @@ We probably won't encounter digital mixers cos they are costly and overkill for 
 This guide won't cover obscure stuff, the focus is stuff we are likely to see and/or use in the course of our business.
 - **Minimal Math and Technical Details**  
 I will avoid stuff like convolutions, kernels, RLC circuits, Fourier and Laplace transforms, etc., and treat components like black boxes. However, these are essential if you want to have a good understanding of sound engineering, which is not the goal of this guide.
-
+- **Minimal Music-specific Details**  
+I won't cover music-specific details like the sound envelope, ASDR, instrument mic-ing as they are not too relevant to our events.
 
 
 **Parts:**  
