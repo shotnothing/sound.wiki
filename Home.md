@@ -12,6 +12,7 @@ I will avoid stuff like convolutions, kernels, RLC circuits, Fourier and Laplace
 - **Minimal Music-specific Details**  
 I won't cover music-specific details like the sound envelope, ADSR, instrument mic-ing and EQ as they are not too relevant to our events.
 
+To make this guide as easy and accessible as possible, I will make many generalizations and simplifications to my explanations. If you need any clarification or the full explanation, feel free to open a GitHub issue/discussion or just dm me. 
 
 **Parts:**  
 * [0. Introduction](https://github.com/shotnothing/sound/wiki/0.-Introduction)
