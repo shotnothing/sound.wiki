@@ -7,7 +7,7 @@ https://content-files.shure.com/Pubs/recording-and-sound-reinforcement/us_pro_al
 
 
 - **Master Handbook of Acoustics** by Everest  
-https://s3.amazonaws.com/arena-attachments/559608/[dd2eece63c4d53a0d1175925afdf17c4.pdf](https://s3.amazonaws.com/arena-attachments/559608/dd2eece63c4d53a0d1175925afdf17c4.pdf)
+https://s3.amazonaws.com/arena-attachments/559608/dd2eece63c4d53a0d1175925afdf17c4.pdf
 
 
 - **Your mixer manual**  
