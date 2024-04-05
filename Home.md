@@ -4,8 +4,11 @@ Welcome to my crash course on sound engineering!
 
 This guide is meant to be an accessible and concise crash-course to practical sound engineering for NUS Hackers' events. As such, the scope of this guide is limited to:
 - **Fully Analog Systems**   
-(we probably won't encounter digital mixers cos they are costly and overkill for us)
--
+We probably won't encounter digital mixers cos they are costly and overkill for us.
+- **Commonly Seen Equipment**  
+This guide won't cover obscure stuff, the focus is stuff we are likely to see and/or use in the course of our business.
+- **Minimal/No Math and Technical Details**  
+I will avoid stuff like convolutions, Fourier and Laplace transforms, Op-amps, and treat components like black boxes. However, these are essential if you want to have a good, first-principles understanding of sound engineering, which is not the goal of this guide.
 
 
 
