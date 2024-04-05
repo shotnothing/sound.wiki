@@ -1,1 +1,1 @@
-.
+Crash-course on Live Sound Reinforcement
