@@ -1,1 +1,1 @@
-by [jw](https://github.com/shotnothing/)
+https://github.com/shotnothing/sound/wiki
