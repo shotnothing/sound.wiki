@@ -2,6 +2,9 @@
 
 Welcome to my crash course on sound engineering!
 
+This guide is meant to be an accessible and concise crash-course to practical sound engineering for club events. As such, the scope of this guide is limited to:
+- Analog Systems
+
 **Parts:**  
 * [0. Introduction](https://github.com/shotnothing/sound/wiki/0.-Introduction)
 * [1. Background](https://github.com/shotnothing/sound/wiki/1.-Background)
