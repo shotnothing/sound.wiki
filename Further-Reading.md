@@ -10,5 +10,7 @@ https://content-files.shure.com/Pubs/recording-and-sound-reinforcement/us_pro_al
 https://s3.amazonaws.com/arena-attachments/559608/dd2eece63c4d53a0d1175925afdf17c4.pdf
 
 
-- **Your mixer manual**  
-RTFM!
+- **Your equipment manual**  
+RTFM  
+.<img src="https://github.com/shotnothing/sound/assets/16388604/f3d07b5b-65e6-4ac0-b45f-abc11b4d8903" width=30% height=30%>
+
